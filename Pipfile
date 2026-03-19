@@ -1,0 +1,9 @@
+[packages]
+hvac = "*"
+PyYAML = "*"
+invoke = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"

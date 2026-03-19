@@ -1,0 +1,7 @@
+---
+- name: Run role-b
+  hosts: all
+  roles:
+    - role-b
+  tags:
+    - role-b

@@ -1,0 +1,14 @@
+plugin: amazon.aws.aws_ec2
+regions:
+  - eu-central-1
+filters:
+  tag:service:
+    - service-b
+hostnames:
+  - private-ip-address
+keyed_groups:
+  - key: tags.service
+    prefix: service
+    separator: "_"
+compose:
+  ansible_host: private_ip_address

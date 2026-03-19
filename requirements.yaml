@@ -1,0 +1,5 @@
+roles:
+  - src: https://github.com/claranet/ansible-role-postgresql.git
+    name: claranet.postgresql
+    scm: git
+    version: "3.1.1"

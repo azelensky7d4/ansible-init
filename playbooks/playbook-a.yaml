@@ -1,0 +1,7 @@
+---
+- name: Run role-a
+  hosts: virtual_machines
+  roles:
+    - role-a
+  tags:
+    - role-a
