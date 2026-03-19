@@ -5,7 +5,7 @@
 This ansible project was made as an example of ansible-init script use and an example of project structure.
 
 ### Project Structure
-Please follow the structure below to ensure 
+Please follow the structure below to ensure consistency and correct script execution.
 ```
 ansible_project/
 ├── group_vars/
@@ -64,5 +64,7 @@ Once the secrets are initialized:
 `ansible-playbook playbooks/<playbook> -i inventories/<inventory>/inventory.yaml -t <tag1,tag2>`
 
 Example:
+
 `ansible-playbook playbooks/playbook-a.yaml -i inventories/inventory-a/inventory.yaml -t role-a`
+
 `ansible-playbook playbooks/playbook-b.yaml -i inventories/inventory-b/inventory.yaml -t role-b`
