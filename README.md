@@ -11,6 +11,8 @@ ansible_project/
 ├── group_vars/
 │   ├── all.yaml                # Common variables for all hosts
 │   └── secrets.yaml            # Secrets encrypted by vault
+├── host_vars/
+│   └── <hostname>.yaml         # Variables specific for a host
 ├── inventories/
 │   ├── inventory-a/
 │   │   ├── inventory.yaml      # Inventory example with static host addresses.
@@ -25,9 +27,9 @@ ansible_project/
 │       ├── tasks/
 │       │   └── main.yaml      # Tasks for the role
 │       ├── handlers/
-│       │   └── main.yaml     # Handlers for the role
-│       ├── files/            # Static files for the role
-│       └── templates/        # Jinja2 templates for the role
+│       │   └── main.yaml      # Handlers for the role
+│       ├── files/             # Static files for the role
+│       └── templates/         # Jinja2 templates for the role
 ├── playbooks/
 │   ├── playbook-a
 │   └── playbook-b
