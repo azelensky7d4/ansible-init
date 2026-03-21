@@ -1,6 +1,8 @@
 ---
 - name: Run role-a
   hosts: virtual_machines
+  vars_files:
+    - group_vars/secrets.yaml
   roles:
     - role-a
   tags:
